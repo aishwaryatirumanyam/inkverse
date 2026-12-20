@@ -109,3 +109,155 @@ nav a:hover {
     background-color: #f1eee9;
     transform: translateY(-3px);
 }
+
+/* ART GENERATOR */
+
+.art-section {
+    padding: 80px 8%;
+    background-color: #101015;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.section-heading h2, 
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.live-status {
+    color: #9bba9a;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.canvas-container {
+    width: 100%;
+    height: 420px;
+    border: 1px solid #33303a;
+    background: #09090d;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    touch-action: manipulation;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    gap: 15px;
+}
+
+.controls p,
+.hint {
+    color: #aaa6a3;
+    font-size: 12px;
+}
+
+.controls button {
+    background: transparent;
+    color: #c59b63;
+    border: 1px solid #c59b63;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #c59b63;
+    color: #09090d;
+}
+
+.hint {
+    margin-top: 18px;
+    text-align: center;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about > p:last-child {
+    color: #aaa6a3;
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #25232a;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #77737a;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 6%;
+    }
+
+    .hero {
+        padding: 90px 7%;
+        min-height: 500px;
+    }
+
+    .art-section {
+        padding: 65px 6%;
+    }
+
+    .canvas-container {
+        height: 330px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .live-status {
+        font-size: 8px;
+    }
+
+    .controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .about {
+        padding: 80pc 7%;
+    }
+
+    footer {
+        padding: 22px 6%;
+        font-size: 8px;
+    }
+}
